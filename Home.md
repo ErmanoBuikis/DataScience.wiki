@@ -1,0 +1,2 @@
+Welcome to the DataScience wiki!
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fmedium.com%2F%40thisismetis%2Froadmap-how-to-learn-machine-learning-in-6-months-7c501889b545&psig=AOvVaw37_Vcw_rodSO5j4vJoq300&ust=1616164734339000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPig6f-Iuu8CFQAAAAAdAAAAABAD)
